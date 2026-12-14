@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="shortcut icon"
+    href="https://cdnv2-tmdt.tgdd.vn/webmwg/production-fe/tmdt-tgdd/public/static/icons/favicon.ico"
+    type="image/x-icon">
+
+
+</head>
+
+<body>
+  <!-- HTML Ngôn ngữ đánh dấu tiêu chuẩn tạo ra các trang web
+Hyper Text Markup Language - Ngôn ngữ đánh dấu siêu văn bản -->
+
+  <!-- Thẻ tiêu đề -->
+  <h1 id="head1">Thẻ tiêu đề 1</h1>
+  <h2>Thẻ tiêu đề 2</h2>
+  <h3>Thẻ tiêu đề 3</h3>
+  <h4>Thẻ tiêu đề 4</h4>
+  <h5>Thẻ tiêu đề 5</h5>
+  <h6>Thẻ tiêu đề 6</h6>
+
+  <h1>Tiêu đề 1 <small>Sub Tiêu đề 1</small></h1>
+
+  <!-- Thẻ đoạn văn -->
+  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+    Tempore voluptate perferendis sapiente laudantium, numquam amet iusto ad sequi possimus dolores quo eveniet quos sit
+    saepe,
+    mollitia ex quod nulla soluta suscipit illum blanditiis.
+    <hr>
+    <!-- Thẻ tạo gạch ngang -->
+    Totam, quisquam? Temporibus asperiores, nulla dignissimos qui ea voluptates excepturi quisquam corporis consequuntur
+    illum
+    laboriosam delectus voluptatum voluptas ex animi, reiciendis rem, explicabo dolorum dicta minima voluptatibus
+    doloribus. <br>
+    <!-- Thẻ ngắt dòng -->
+    Vel quaerat quasi architecto amet eligendi quos quisquam expedita, voluptatum enim ab repellendus repudiandae animi
+    explicabo pariatur officiis excepturi cupiditate ipsum tempore cumque vero, assumenda magnam fuga consequuntur
+    maiores!
+    Ex quam aut iure alias similique totam nam delectus commodi?
+  </p>
+
+  <!-- HTML Style -->
+  <p style="color: aqua;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Recusandae, saepe.</p>
+  <p style="background-color: brown;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, odit?</p>
+  <p style="font-size: 30px;"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, exercitationem?</p>
+
+  <!-- in đậm, in nghiêng -->
+  <p>Lorem <b>Bold</b>ipsum dolor sit amet consectetur <b>Strong</b> adipisicing elit. Nostrum, consectetur.</p>
+  <p>Lorem <i>talic</i>ipsum dolor sit amet consectetur <em>emphasis</em>adipisicing elit. Nostrum, consectetur.</p>
+  <p><mark>Đanh dấu highlight văn bản</mark></p>
+  <p><del>Xóa gạch ngang chữ</del></p>
+  <p><u>gạch chân</u></p>
+  <p>Mười mũ 2: 10 <sup>2</sup></p>
+  <p>Thẻ sub <sub>Văn bản chỉ số dưới</sub></p>
+
+  <!-- <q>: Dùng để trích dẫn một câu ngắn (Quotation).
+<blockquote>: Dùng để trích dẫn một đoạn văn dài.
+<cite>: Dùng để chỉ tên tác phẩm hoặc nguồn trích dẫn (Citation). -->
+  <p>He said: <q>Practice makes perfect.</q></p>
+  <p>
+  <blockquote>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam corrupti possimus asperiores voluptatum
+    accusamus nam optio voluptas, voluptatibus odio consequuntur, placeat delectus ullam quaerat, perferendis ab iure!
+    Nesciunt, rem dicta.</blockquote>
+  </p>
+  <p>I love reading <cite>Harry Potter</cite>.</p>
+  <!-- định nghĩa các từ/chữ viết tắt -->
+  <abbr title="VN">Việt Nam</abbr>
+  <!-- địa chỉ email, url, sđt, địa chỉ nhà,... -->
+  <address>vandungng1101@gmail.com</address>
+  <!-- Xác định hướng của văn bản
+dir="ltr": Hiển thị từ trái sang phải.
+dir="rtl": Hiển thị từ phải sang trái. -->
+  <p><bdo dir="ltr">Hello world</bdo></p>
+  <p><bdo dir="rtl">Hello world</bdo></p>
+
+  <!-- Thẻ liên kết - HTML Links -->
+  <!-- Absolute URL -->
+  <a href="https://www.thegioididong.com/" title="Thế giới di động">Thế giới di động</a> <br>
+  <a href="https://www.thegioididong.com/" target="_blank"><img
+      src="https://cdnv2-tmdt.tgdd.vn/webmwg/production-fe/tmdt-tgdd/public/static/images/logo-tgdd.png" alt=""></a>
+  <br>
+  <!-- Tự động mở phần mềm mail -->
+  <a href="mailto:vandungng1101@gmail.com">Send to vandungng1101@gmail.com</a> <br>
+  <button onclick="document.location='https://www.thegioididong.com/'">Thế giới di động</button> <br>
+  <!-- Relative Url -->
+  <a href="./access/index2.html">Index 2</a> <br>
+
+  <a href="#head1">Go to Thẻ tiêu đề 1</a> <br>
+
+  <!-- HTML image -->
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHSb8c4nZtdb0DLIcgL47SILNqxtrJ8McbLb2k9BuJMA&s=10"
+    alt="meme dog" width="500px" height="300px"> <br>
+  <img src="./access/images/dog.p.png" alt="ảnh chó" style="width: 500px; height: 300px;"> <br>
+
+  <!-- HTML picture -->
+  <!-- Picture Element: Cho phép chúng ta hiển thị các hình ảnh khác nhau tùy theo những kích thước màn hình khác nhau.
+ -->
+  <picture>
+    <source media="(min-width: 776px)" srcset="./access/images/meo_1.png">
+    <source media="(min-width: 480px)" srcset="./access/images/meo_2.png">
+    <img src="./access/images/meo_3.png">
+  </picture>
+
+  <!-- HTML Favicon hiển thị icon bên cạnh title trên tab
+   Các loại định dạng của favicon: ico, png, gif, svg, jpeg  
+   Mở dev tool sau đó crtl + F tìm ico
+ -->
+
+  <!-- table -->
+  <table border="1">
+    <tr>
+      <th>ID</th>
+      <th>Product name</th>
+      <th>Cost</th>
+      <th>Quantity</th>
+      <th>Address</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Banana</td>
+      <td>1000</td>
+      <td>5</td>
+      <td rowspan="2">Vietnam</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Apple</td>
+      <td>2000</td>
+      <td>5</td>
+      <!-- <td>Vietnam</td> -->
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Grape</td>
+      <td>4000</td>
+      <td>10</td>
+      <td>China</td>
+    </tr>
+    <tr>
+      <td colspan="3">Sum</td>
+      <td>20</td>
+    </tr>
+  </table>
+
+  <!-- HTML List -->
+  <!-- có sắp xếp -->
+  <ol type="1">
+    <!-- 1 a A i I -->
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Water</li>
+  </ol>
+
+  <!-- Không sắp xếp -->
+  <ul style="list-style-type: circle;">
+    <!-- circle, square, disc, none -->
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Water</li>
+  </ul>
+
+  <!-- mô tả -->
+  <dl>
+    <dt>Coffee</dt>
+    <dd>- Pure black</dd>
+
+
+    <dt>Tea</dt>
+    <dd>- Shan Tuyet</dd>
+  </dl>
+
+  <!-- BLOCK
+Block có thể hiểu theo nghĩa tiếng Việt là một khối.
+Trong HTML, Block là một kiểu hiển thị cho các Elements.
+Một Block sẽ bắt đầu trên một dòng mới, và mặc định chiếm 100% chiều rộng màn hình có sẵn.
+Block có thể thay đổi width - height thoải mái.
+Có 2 thẻ HTML phổ biến dạng Block thường được sử dụng là <div> và <p>
+Ngoài ra còn nhiều thẻ khác như:
+<address> <article> <blockquote> <canvas> <dd> <dl> <dt> <footer> <form> <h1>-<h6> <header> <hr> <li> <main> <nav> <ol> <pre> <section> <table> <tfoot> <ul> <video>
+ -->
+
+  <!-- INLINE
+  Inline - nội tuyến: có thể hiểu đơn giản là ở trên cùng một hàng.
+Inline là một kiểu hiển thị cho các Elements.
+Inline không tạo dòng mới mà sẽ nối tiếp trên cùng dòng.
+Inline sẽ chiếm width - height đủ dùng (theo nội dung mà nó chứa bên trong) và không thể thay đổi.
+Thẻ HTML phổ biến nhật dạng Inline thường được sử dụng là <span>, <a>
+Ngoài ra còn nhiều thẻ khác như:
+<a> <abbr> <b> <bdo> <br> <button> <cite> <code> <em> <i> <img> <input>  <label> <map> <object> <output> <q> <script> <select> <small> <strong> <sub> <sup> <textarea>
+Lưu ý: Code đúng chuẩn thì một phần tử dạng Inline không được phép chứa phần tử con dạng Block nhé.
+   -->
+
+  <!-- INLINE - BLOCK
+    Inline-block: Là một kiểu hiển thị kết hợp giữa block và inline.
+Phần tử có kiểu inline-block sẽ giữ đặc điểm của inline (hiển thị trên cùng một dòng), nhưng có thể điều chỉnh chiều rộng và chiều cao như một thẻ block. Ví dụ:
+<span style="display: inline-block; width: 500px;">TrungQuanDev</span>
+
+Note: Block thường được dùng để tạo thành phần có cấu trúc lớn, còn Inline thường dùng cho các thành phần nhỏ hơn cũng như không làm gián đoạn văn bản trên một dòng.
+ -->
+
+  <!-- Class và Id là 2 thuộc tính phổ biến để bạn gắn nhãn hoặc định danh cho các phần tử (HTML Elements) trên trang web.
+- Nhiệm vụ của chúng là giúp chúng ta phân biệt các phần tử, tùy chỉnh giao diện bằng CSS, hoặc thao tác truy cập DOM tới các phần tử thông qua JavaScript.
+Điểm Khác Nhau Quan Trọng giữa Id so với Class:
+- Id là Unique, vì vậy một phần tử HTML phải có một Id riêng biệt - không được trùng lặp với bất kỳ phần tử nào khác. (Nhớ lại ví dụ bài HTML Link - Chúng ta đã dùng Id để làm một chiếc mục lục - unique)
+- Còn đối với Class thì thoải mái hơn, có thể có nhiều phần tử HTML cùng sử dụng chung một tên Class được, cũng như ngược lại: Một phần tử có thể có nhiều class khác nhau. Rất phù hợp để bạn thao tác với nhiều phần tử trên trang web cùng lúc, đặc biệt là thao tác xử lý giao diện trên trang web với CSS.
+
+ Cú pháp truy cập tới Id từ CSS: Dùng dấu (#) trước tên class
+Cú pháp truy cập tới Class từ CSS: Dùng dấu chấm (.) trước tên class
+Cú pháp truy cập tới Id từ JS: Dùng method getElementById()
+Cú pháp truy cập tới Class từ JS: Dùng method getElementsByClassName()
+Ngoài ra còn querySelector() và querySelectorAll() (2 cái này mình đưa keyword để các bạn tham khảo trước, còn mình sẽ dạy kỹ ở bộ JavaScript Master để tránh lan man nhé)
+
+
+Có thể kết hợp cả Id và nhiều Class trên một phần tử HTML Element.
+Cơ bản thứ tự ưu tiên của css khi áp dụng vào phần tử: Inline Styles > Id > Class
+-->
+
+  <!-- JS trong HTML -->
+  <!-- Sử dụng trực tiếp trong html -->
+  <br>
+  <button onclick="alert('JavaScript')">Click here</button>
+  <br>
+  <p id="js-test"></p>
+  <!-- Sử dụng script trong html -->
+  <script>document.getElementById("js-test").innerHTML = "JavaScript"</script>
+  <!-- Sử dụng file js riêng, có thể dùng async, defer nếu muốn để thẻ ở head -->
+
+
+  <!-- HTML IFRAME -->
+  <iframe src="https://vnexpress.net/khoa-hoc-cong-nghe" frameborder="0" height="330" width="550"></iframe>
+  <br>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/4IriiEz2XiI?si=S6EZhKVNBHvDgFD2"
+    title="YouTube video player" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <br>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.2113920012753!2d106.72210020000001!3d10.795115299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317527c2f8f30911%3A0x36ac5073f8c91acd!2sLandmark%2081!5e0!3m2!1sen!2s!4v1797255619713!5m2!1sen!2s"
+    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <br>
+
+  <!-- HTML Entities - Symbols - Emojis
+dùng: entity name hoặc entity code.
+ -->
+
+  <!-- Multimedia: hiểu là đa phương tiện. Ví dụ hiển thị một video trên trang web:
+<video width="320" height="240" controls autoplay muted playsinline loop>
+   <source src="videos/coffee-video.mp4" type="video/mp4">
+   Trình duyệt của bạn không hỗ trợ hiển thị video!
+ </video>
+controls: Hiển thị thanh điều khiển: play - pause, volume…vv
+autoplay kết hợp muted: Video sẽ tự động phát với âm thanh mặc định là tắt.
+loop: tự động lặp lại cho video.
+poster: hình ảnh thumbnail trước khi video được phát
+playsinline: Ở màn hình của thiết bị mobile, video sẽ được chạy mà không phải bật full screen.
+
+
+
+<audio controls autoplay muted loop>
+   <source src="audio/Invisible Beauty - Aakash Gandhi.mp3" type="audio/mpeg">
+   Trình duyệt của bạn không hỗ trợ tệp âm thanh!
+ </audio>
+controls: Hiển thị các nút điều khiển như play - pause, volume…vv
+autoplay kết hợp muted: Audio sẽ tự động phát với âm thanh mặc định là tắt.
+loop: tự động lặp lại âm thanh.
+Note: Vấn đề về tự động bật âm thanh / video: phần lớn các trình duyệt hiện đại đều đã chặn tính năng này mặc định bởi vì nó gây ra trải nghiệm người dùng không tốt.
+
+-->
+
+  <!-- HTML FORM
+ Form dịch ra tiếng Việt mình là biểu mẫu, dùng để nhập thông tin để gửi lên Web Server
+- Bên trong mỗi Form sẽ có các thẻ input, select, radio…vv. Ví dụ cơ bản nhất:
+	<form action="https://www.google.com/search" method="get" autocomplete="on">
+   <label for="search">Keyword:</label><br>
+   <input type="text" id="search" name="q" placeholder="Search Google...">
+   <button type="submit">Search</button>
+ </form>
+action: Nơi gửi dữ liệu.
+method: Kiểu gửi: (GET / POST) Sau này làm chuẩn RESTful API thì thêm PUT/PATCH/DELETE
+name: Tên của form (nên dùng khi trên một trang web có nhiều form cùng lúc)
+autocomplete: Có cho phép tự động điền giá trị vào form hay không?
+ -->
+
+  <!-- INPUT -->
+  <div>
+    <form action="" method="post">
+      <label>Họ tên:</label>
+      <input type="text" placeholder="Nhập họ tên"> <br>
+      <label for="password">Mật khẩu:</label>
+      <input type="password" id="password" name="password" placeholder="Nhập mật khẩu"> <br>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Nhập email"> <br>
+      <label for="age">Tuổi:</label>
+      <input type="number" id="age" name="age" min="1" max="100"> <br>
+      <label for="phone">Số điện thoại:</label>
+      <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại"> <br>
+      <p>Giới tính:</p>
+
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Nam</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Nữ</label> <br>
+      <p>Sở thích:</p>
+
+      <input type="checkbox" id="game" name="hobby" value="game">
+      <label for="game">Chơi game</label>
+
+      <input type="checkbox" id="music" name="hobby" value="music">
+      <label for="music">Nghe nhạc</label>
+
+      <input type="checkbox" id="sport" name="hobby" value="sport">
+      <label for="sport">Thể thao</label> <br>
+
+      <label for="birthday">Ngày sinh:</label>
+      <input type="date" id="birthday" name="birthday"> <br>
+
+      <label for="time">Thời gian:</label>
+      <input type="time" id="time" name="time"> <br>
+
+      <label for="avatar">Ảnh đại diện:</label>
+      <input type="file" id="avatar" name="avatar"> <br>
+
+      <label for="color">Chọn màu:</label>
+      <input type="color" id="color" name="color"> <br>
+
+      <label for="volume">Âm lượng:</label>
+      <input type="range" id="volume" name="volume" min="0" max="100"> <br>
+
+      <label for="website">Website:</label>
+      <input type="url" id="website" name="website" placeholder="https://example.com"> <br>
+
+      <input type="button" value="Next">
+      <input type="reset" value="Reset">
+      <input type="submit" value="Submit">
+
+      <br>
+      <hr>
+      <button type="button">Next</button>
+      <button type="reset">Reset</button>
+      <button type="submit">Submit</button>
+      <hr>
+      <label>Your feedback:</label><br>
+      <textarea name="feedback" rows="5" cols="40" placeholder="Enter your feedback here..."></textarea>
+      <br><br>
+      <label>Rate:</label><br>
+      <select name="satisfaction" multiple>
+        <option value="very_satisfied">Very satisfied</option>
+        <option value="satisfied">Satisfied</option>
+        <option value="neutral">Neutral</option>
+        <option value="unsatisfied">Unsatisfied</option>
+      </select><br><br>
+
+      <h3>
+        type="hidden" – Input ẩn
+        Không chiếm không gian hiển thị.
+        - Không hiển thị trên giao diện.
+        - Người dùng không thể nhìn thấy hoặc nhập vào.
+        - Giá trị vẫn được gửi lên server khi submit form (nếu có name và không bị vô hiệu hóa).
+        Disabled – Vô hiệu hóa input
+        Vẫn chiếm không gian như input bình thường.
+        - Input vẫn hiển thị trên giao diện.
+        - Người dùng không thể nhập hoặc thay đổi giá trị.
+        - Giá trị không được gửi lên server khi submit form.
+      </h3>
+
+
+      <!-- 
+       name	Tên dữ liệu gửi lên server
+       id	Định danh input
+       autofocus	Tự động focus vào input
+       checked	Mặc định được chọn
+       min	Giá trị nhỏ nhất
+       max	Giá trị lớn nhất
+       minlength	Số ký tự tối thiểu
+       maxlength	Số ký tự tối đa
+       autocomplete	Tự động gợi ý dữ liệu
+       - type: kiểu của input: text, password, email, number, date, color, file…vv
+        - placeholder: Nội dung giữ chỗ, kiểu để gợi ý user nhìn vào biết nên điền gì.
+        - required: bắt buộc phải nhập nội dung.
+        - value: nội dung của thẻ input
+        - readonly: thẻ input chỉ đọc
+        - disabled: thẻ input bị vô hiệu hóa. còn cái nào đi làm hay dùng nữa không
+       -->
+    </form>
+  </div>
+  <div>
+    <h1>HTML FORM - INPUT FILE</h1>
+    <form action="./uploads" method="POST" enctype="multipart/form-data">
+      <label>Avatar:</label><br>
+      <input type="file" name="avatar" accept="image/*"><br><br>
+      <button type="submit">Upload</button>
+    </form>
+
+
+    <!-- enctype="multipart/form-data": bắt buộc khi gửi file.
+    accept="image/*": giới hạn chỉ cho chọn hình ảnh. -->
+
+
+  </div>
+  <h1>- date: Chỉ chọn ngày, tháng, năm.
+    - datetime-local: Chọn ngày, tháng, năm và giờ, phút.</h1>
+  <div>
+    <form>
+      <label>Choose a booking date:</label><br>
+      <input type="date" name="booking-date" min="2025-08-03" max="2025-08-05" required><br><br>
+      <button type="submit">Confirm</button>
+    </form>
+    <!-- min: Giới hạn ngày nhỏ nhất được chọn.
+    max: giới hạn ngày lớn nhất được chọn. -->
+
+  </div>
+  <div>
+    <form>
+      <label>Choose a booking date:</label><br>
+      <input type="datetime-local" id="meeting-time" name="meeting-time" value="2025-08-03T23:05"><br><br>
+      <button type="submit">Confirm</button>
+    </form>
+    <!-- datetime-local -->
+
+  </div>
+  <div>
+    <h1>Details & Summary: Kết hợp để ẩn hiện nội dung.
+      summary: Thẻ này nằm trong thẻ details, khi click vào sẽ đóng/mở nội dung bên trong.
+      Thuộc tính open: mặc định khi vào trang là sẽ mở danh sách luôn.
+    </h1>
+    <details open>
+      <summary>Chi tiết đơn hàng:</summary>
+      <p>- Sản phẩm: Apple Magic Mouse 3 Black</p>
+      <p>- Giá: 2.000.000 VNĐ</p>
+      <p>- Ngày giao hàng: 01/08/2025</p>
+    </details>
+
+  </div>
+  <div>
+    <h1>
+      Progress: Dùng để hiển thị tiến độ của một tác vụ như tải, xử lý…vv
+      value: Giá trị hiện tại.
+      max: Giá trị tối đa của thanh progress.
+    </h1>
+    <label>Đang tải dữ liệu...</label>
+    <progress value="60" max="100"></progress>
+  </div> <br>
+  <hr>
+  <br>
+  <div>
+    Meter: Biểu diễn mức độ hoặc giá trị trong phạm vi đo lường
+    <label>Nhiệt độ CPU:</label>
+    <meter value="70" min="0" max="100" low="50" high="80" optimum="60"></meter>
+    <h2>
+      value: Giá trị hiện tại.
+      min: Giá trị tối thiểu của thanh progress.
+      max: Giá trị tối đa của thanh progress.
+      low: Ngưỡng thấp nhất của thanh progress, khi dưới ngưỡng này sẽ đổi màu.
+      high: Ngưỡng cao nhất của thanh progress, khi vượt ngưỡng này sẽ đổi màu.
+      optimum: Ngưỡng giá trị lý tưởng nhất của thanh progress.
+      Lưu ý: Màu sắc mặc định của thanh đo có thể sẽ khác nhau tùy theo trình duyệt.
+    </h2>
+
+  </div>
+</body>
+
+</html>

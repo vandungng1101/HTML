@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1 {
+            margin: 0 auto;
+            width: 500px;
+            height: 300px;
+            background-color: cadetblue;
+            color: brown;
+        }
+
+        @media screen and (max-width: 400px) {
+            /* Áp dụng CSS khi màn hình nhỏ hơn hoặc bằng kích thước quy định. */
+            .div1 {
+                width: 300px;
+            }
+        }
+
+        @media screen and (min-width: 700px) {
+            /* Áp dụng CSS khi màn hình lớn hơn hoặc bằng kích thước quy định. */
+            .div1 {
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">Lorem ipsum dolor sit amet.</div>
+    
+</body>
+</html>
